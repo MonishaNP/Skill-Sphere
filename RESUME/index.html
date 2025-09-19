@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+
+
+</head>
+
+<body>
+    <header>
+        <div class="logo"><i class="fas fa-file-alt"></i> Skill Sphere</div>
+        <nav>
+            <span id="welcomeUser" style="display:none;"></span>
+            <button id="loginBtn">Login</button>
+            <button id="signupBtn">Sign Up</button>
+            <button id="logoutBtn" style="display:none;">Logout</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="banner-section" id="bannerSection">
+            <img src="images/download.jfif" alt="Banner Full Image" class="banner-full-image" />
+            <div class="banner-text-overlay">
+                <h1>Create Stunning Resumes & Designs</h1>
+                <p>Create a professional resume in minutes.<br /> Select your style and stand out from the crowd!</p>
+            </div>
+        </section>
+
+
+        <section class="templates-section" id="templatesSection" style="display:none;">
+            <h2>Select a Resume Template</h2>
+            <div class="templates-grid">
+                <div class="template-card" onclick="selectTemplate(1)">
+                    <img src="images/Screenshot (504).png" alt="Template 1" />
+                    <div>Atlantic Blue</div>
+                </div>
+                <div class="template-card" onclick="selectTemplate(2)">
+                    <img src="images/Screenshot (505).png" alt="Template 2" />
+                    <div>Executive</div>
+                </div>
+                <div class="template-card" onclick="selectTemplate(3)">
+                    <img src="images/Screenshot (506).png" alt="Template 3" />
+                    <div>Blue Steel</div>
+                </div>
+                <div class="template-card" onclick="selectTemplate(4)">
+                    <img src="images/Screenshot (507).png" alt="Template 4" />
+                    <div>Banking</div>
+                </div>
+                <div class="template-card" onclick="selectTemplate(5)">
+                    <img src="images/Screenshot (508).png" alt="Template 5" />
+                    <div>Quicksilver</div>
+                </div>
+                <div class="template-card" onclick="selectTemplate(6)">
+                    <img src="images/Screenshot (509).png" alt="Template 6" />
+                    <div>Modern Bold</div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="builderSection" style="display:none;">
+            <div class="resume-builder-container">
+                <aside class="sidebar" id="sidebar">
+                    <button onclick="showSection('personal')">Personal Info</button>
+                    <button onclick="showSection('education')">Education</button>
+                    <button onclick="showSection('skills')">Skills</button>
+                    <button onclick="showSection('certifications')">Certifications</button>
+                    <button onclick="showSection('experience')">Experience</button>
+                    <button onclick="showSection('summary')">Summary</button>
+                    <button onclick="showPreview()">Preview</button>
+                    <button onclick="downloadResume()">Download</button>
+                </aside>
+                <main class="content" id="contentArea"></main>
+            </div>
+            <div id="resume-preview"></div>
+        </section>
+    </main>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close" id="closeLogin">&times;</span>
+            <h3>Login</h3>
+            <input type="email" id="loginEmail" placeholder="Email" />
+            <input type="password" id="loginPassword" placeholder="Password" />
+            <button id="loginSubmit">Login</button>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal" id="signupModal">
+        <div class="modal-content">
+            <span class="close" id="closeSignup">&times;</span>
+            <h3>Sign Up</h3>
+            <input type="text" id="signupName" placeholder="Full Name" />
+            <input type="email" id="signupEmail" placeholder="Email" />
+            <input type="password" id="signupPassword" placeholder="Password" />
+            <button id="signupSubmit">Sign Up</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-section">
+            <div class="logo"><i class="fas fa-file-alt"></i> Skill Sphere</div>
+            <div class="footer-social">
+                <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="footer-section">
+            <h4>Company</h4>
+            <div class="footer-links">
+                <a href="#">About us</a>
+                <a href="#">Careers</a>
+                <a href="#">FAQs</a>
+                <a href="#">Contact us</a>
+                <a href="#">Coach</a>
+            </div>
+        </div>
+        <div class="footer-section">
+            <h4>Quick Links</h4>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Shipping & Delivery Policy</a>
+                <a href="#">Returns & Refund Policy</a>
+                <a href="#">Plans & Pricing</a>
+            </div>
+        </div>
+        <div class="footer-section">
+            <h4>Subscribe</h4>
+            <div>
+                <input type="email" placeholder="Get Product Updates"
+                    style="padding:0.6rem 1rem;border-radius:6px;border:1.5px solid #7161ef;width:170px" />
+                <button class="btn-primary" style="padding:0.64rem 1rem;">&#8594;</button>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2025 Skill Sphere. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="JS/main.js"></script>
+
+</body>
+
+</html>
